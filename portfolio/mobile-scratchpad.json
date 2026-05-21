@@ -1,0 +1,17 @@
+{
+  "section": "mobile",
+  "category": "react-native",
+  "n": 2,
+  "title": "Mobile-Scratchpad",
+  "img": "mobile-scratchpad.png",
+  "imgFeatured": "mobile-scratchpad-featured.png",
+  "desc": "A mobile version of a personal, convenient and remotely accesible scratchpad for easily sharing snippets of texts, code blocks and other small files.",
+  "code": "https://github.com/Naadir-Dev-Portfolio/Mobile-Scratchpad/blob/main/README.md",
+  "details": "https://github.com/Naadir-Dev-Portfolio/Mobile-Scratchpad/blob/main/README.md",
+  "tags": [
+    "React Native",
+    "HTML",
+    "CSS",
+    "Javascript"
+  ]
+}
